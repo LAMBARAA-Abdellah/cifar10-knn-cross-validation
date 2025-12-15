@@ -20,7 +20,7 @@ L'entraînement a été effectué sur **Google Colab**, avec un **KNN + PCA** po
 
 La figure suivante illustre la précision moyenne obtenue pour chaque valeur de **K**, ainsi que l'écart‑type sur les folds.
 
-![Cross Validation Curve](./ee22f147-414e-4c67-ab55-dae35983aa41.png)
+![Cross Validation Curve](./resultat.png)
 
 ---
 
@@ -35,18 +35,7 @@ La figure suivante illustre la précision moyenne obtenue pour chaque valeur de 
 
 ## 👨‍💻 Auteur
 
-**Nom : Abdellah**  
+**Nom : Abdellah LAMBARAA**  
 **Projet : Travail à rendre — KNN & Cross‑Validation CIFAR‑10**
 
 ---
-
-## 📂 Structure
-
-```
-README.md
-ee22f147-414e-4c67-ab55-dae35983aa41.png
-```
-
----
-
-## ✔️ Fin du rapport
